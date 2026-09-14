@@ -14,3 +14,7 @@ $RECYCLE.BIN/
 # Local scratch
 *.log
 .tmp/
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
