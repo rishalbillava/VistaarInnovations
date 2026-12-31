@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import './styles.css';
+import Projects from './Projects.jsx';
 
 function App() {
   useEffect(() => {
@@ -48,6 +49,7 @@ function App() {
     </a>
     <nav className="nav" aria-label="Primary">
       <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
       <a href="#process">Process</a>
       <a href="#approach">Approach</a>
       <a href="#contact">Contact</a>
@@ -68,7 +70,7 @@ function App() {
         <p className="triad"><span>Innovate</span><span className="sep">|</span><span>Create</span><span className="sep">|</span><span>Transform</span></p>
         <div className="hero-cta">
           <a className="btn btn--grad" href="#contact">Tell us what you need</a>
-          <a className="btn btn--line" href="#services">See what we do</a>
+          <a className="btn btn--line" href="#projects">View our projects</a>
         </div>
       </div>
 
@@ -129,6 +131,8 @@ function App() {
       </div>
     </div>
   </section>
+
+  <Projects />
 
   <section id="process" className="sec sec--tint">
     <div className="wrap">

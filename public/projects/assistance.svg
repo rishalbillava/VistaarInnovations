@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 820" font-family="Arial, sans-serif" fill="#113f38">
+  <title>Illustration of a driver requesting roadside help and a mechanic accepting the job</title>
+  <defs>
+    <pattern id="roads" patternUnits="userSpaceOnUse" width="285" height="240" patternTransform="rotate(-18)">
+      <rect width="285" height="240" fill="#e6eae4"/>
+      <path d="M0 0h285v240M0 120h285M93 0v120m95 0v120" stroke="white" stroke-width="11" fill="none"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="15" stdDeviation="18" flood-color="#233738" flood-opacity=".15"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="820" fill="url(#roads)"/>
+  <path d="M806 0h283l-48 116-185 60-69-113zM480 695l174-51 66 207H420zM1166 465l125-35v232l-73 20zM0 0h202L51 221H0z" fill="#c0dfc5"/>
+  <g stroke-linejoin="round" fill="none">
+    <path d="M551-44q-24 166 166 231t67 315T990 867" stroke-width="61" stroke="#b3dfed"/>
+    <path d="M350 175 622 379l559-181 120 85M683 859l250-510-141-383M150 774l744-241 118 66 314-98M1049 840l-17-203 188-383" stroke="#fff" stroke-width="25"/>
+    <path d="m636 437 210-68 89 274 383-125" stroke-width="25" stroke="#fff"/>
+    <path d="M655 610 801 562 878 405 849 305 1067 235" stroke-width="31" stroke="#fff"/>
+    <path d="M655 610 801 562 878 405 849 305 1067 235" stroke-width="17" stroke="#137a65"/>
+  </g>
+  <circle cx="655" cy="610" r="71" fill="#137a65" opacity=".15"/>
+  <circle cx="655" cy="610" r="39" fill="#137a65" stroke="#fff" stroke-width="9"/>
+  <path d="m637 605 38-15-14 39-7-18z" fill="#fff"/>
+  <g filter="url(#shadow)">
+    <path d="M1067 241c-28-32-68-76-68-112a68 68 0 1 1 136 0c0 36-40 80-68 112z" fill="#fa6b3c"/>
+    <circle cx="1067" cy="129" r="26" fill="#fff"/>
+    <rect x="65" y="74" width="491" height="669" rx="36" fill="#fff"/>
+  </g>
+  <rect x="110" y="123" width="84" height="84" rx="25" fill="#113f38"/>
+  <g fill="none" stroke="#b4f2c5" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="m126 163 9-14h34l9 14v15h-52zm0 0h52m-45 16v5m38-5v5m-36-14h4m26 0h4"/>
+  </g>
+  <text x="218" y="172" font-size="22" letter-spacing="2" font-weight="bold">ROADSIDE HELP</text>
+  <g font-size="49" font-weight="bold">
+    <text x="109" y="291">Flat tyre</text>
+    <text x="109" y="347">assistance</text>
+  </g>
+  <path d="M112 389h396" stroke="#e7ecea" stroke-width="3"/>
+  <path d="M133 446v160" stroke="#dfe9e5" stroke-width="5"/>
+  <path d="M133 446v81" stroke="#137a65" stroke-width="5"/>
+  <g fill="#137a65"><circle cx="133" cy="446" r="19"/><circle cx="133" cy="527" r="19"/></g>
+  <path d="m124 446 6 6 12-13m-18 88 6 6 12-13" fill="none" stroke="#fff" stroke-width="4"/>
+  <circle cx="133" cy="608" r="16" stroke="#c7d6d0" stroke-width="5" fill="#fff"/>
+  <g font-size="28">
+    <text x="180" y="455">Request sent</text>
+    <text x="180" y="536" font-weight="bold">Mechanic assigned</text>
+    <text x="180" y="617" fill="#596c68">Repair complete</text>
+  </g>
+  <text x="110" y="692" font-size="19" letter-spacing="3" fill="#55706a">SAMPLE BOOKING</text>
+</svg>
