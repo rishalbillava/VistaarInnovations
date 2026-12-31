@@ -130,7 +130,12 @@ a{color:inherit}
 }
 .nav a:hover{color:var(--text)}
 .nav a:hover::after{right:0}
-@media (max-width:800px){.nav{display:none}}
+@media (max-width:860px){
+  .nav{gap:16px}
+  .nav a:not([href="#projects"],[href="#services"]){display:none}
+  .nav a{color:var(--text);padding-block:12px}
+}
+@media (max-width:380px){.head-in{gap:10px}.nav{gap:10px}}
 
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:9px;

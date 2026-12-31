@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 820" font-family="Arial, sans-serif" fill="#14254b">
+  <title>Illustration of warehouse sales reports with sample data</title>
+  <rect width="1280" height="820" fill="#edf3fa"/>
+  <path fill="#12254b" d="M0 0h1280v245H0z"/>
+  <g fill="#fff">
+    <path d="M60 87V67h9v20zm16 0V54h9v33zm16 0V39h9v48z" fill="#61dbd5"/>
+    <text x="123" y="80" font-size="40" font-weight="bold">Sales overview</text>
+    <rect x="994" y="38" width="222" height="56" rx="28" fill="#253b64"/>
+    <text x="1105" y="73" text-anchor="middle" font-size="21" letter-spacing="2">SAMPLE DATA</text>
+    <rect x="60" y="138" width="372" height="178" rx="20"/>
+    <rect x="454" y="138" width="372" height="178" rx="20"/>
+    <rect x="848" y="138" width="372" height="178" rx="20"/>
+    <rect x="60" y="346" width="652" height="420" rx="20"/>
+    <rect x="736" y="346" width="484" height="420" rx="20"/>
+  </g>
+  <g font-size="26" fill="#516583">
+    <text x="94" y="194">Units sold</text>
+    <text x="488" y="194">Customers</text>
+    <text x="882" y="194">Warehouses</text>
+  </g>
+  <g font-size="58" font-weight="bold">
+    <text x="92" y="270">120</text>
+    <text x="486" y="270">36</text>
+    <text x="880" y="270">3</text>
+  </g>
+  <g fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M279 263l23-26 21 12 25-28 20 13 30-39" stroke="#2869ec"/>
+    <path d="M673 263l22-28 21 13 23-39 22 17 29-16" stroke="#059d9d"/>
+    <path d="M1065 260h35v-28h41v-29h38" stroke="#7559e0"/>
+  </g>
+  <g font-weight="bold" font-size="30">
+    <text x="100" y="413">Weekly sales</text>
+    <text x="776" y="413">Product mix</text>
+  </g>
+  <path d="M108 480h546M108 546h546M108 612h546M108 678h546" stroke="#e0e9f7" stroke-width="2"/>
+  <g fill="#2869ec">
+    <rect x="140" y="568" width="82" height="110" rx="9"/>
+    <rect x="272" y="508" width="82" height="170" rx="9"/>
+    <rect x="404" y="548" width="82" height="130" rx="9"/>
+    <rect x="536" y="488" width="82" height="190" rx="9" fill="#0ca4a4"/>
+  </g>
+  <g font-size="24" text-anchor="middle">
+    <text x="181" y="550">22</text><text x="313" y="490">34</text><text x="445" y="530">26</text><text x="577" y="470">38</text>
+    <g fill="#516583"><text x="181" y="720">Week 1</text><text x="313" y="720">Week 2</text><text x="445" y="720">Week 3</text><text x="577" y="720">Week 4</text></g>
+  </g>
+  <g fill="none" stroke-width="19" stroke-linecap="round">
+    <path d="M790 530h370M790 614h370M790 698h370" stroke="#e8eff8"/>
+    <path d="M790 530h222" stroke="#2869ec"/>
+    <path d="M790 614h111" stroke="#0ca4a4"/>
+    <path d="M790 698h37" stroke="#7559e0"/>
+  </g>
+  <g font-size="25">
+    <text x="781" y="500">Solar panels</text><text x="781" y="584">Inverters</text><text x="781" y="668">Batteries</text>
+    <g text-anchor="end" font-weight="bold"><text x="1170" y="500">60%</text><text x="1170" y="584">30%</text><text x="1170" y="668">10%</text></g>
+  </g>
+</svg>
