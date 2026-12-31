@@ -1,11 +1,14 @@
-// Keep previews on this site. Only link to pages suitable for public visitors.
 export const projects = [
   {
     name: 'Aakarshana Constructions',
     type: 'Websites',
     category: 'Architecture · 3D concept',
     preview: 'aakarshana.webp',
-    url: 'https://aakarshana-constructions.vercel.app/',
+    photos: [
+      { file: 'palm-house.webp', alt: 'Palm House exterior concept' },
+      { file: 'courtyard.webp', alt: 'Courtyard concept at dusk' },
+      { file: 'palm-living.webp', alt: 'Living room concept' },
+    ],
     summary: 'A construction website that lets visitors explore a house in 3D and watch it take shape on film.',
     details: 'Visitors can watch the Palm House construction film, explore a 3D model and browse concept interiors before contacting the team about a build or renovation.',
   },
@@ -14,7 +17,10 @@ export const projects = [
     type: 'Websites',
     category: 'Solar energy · Product catalogue',
     preview: 'wekraft.webp',
-    url: 'https://wekraft-dsuq.vercel.app/',
+    photos: [
+      { file: 'panels.webp', alt: 'Solar panel array' },
+      { file: 'solar.webp', alt: 'Ground-mounted solar panels' },
+    ],
     summary: 'A searchable catalogue for buyers comparing solar panels, inverters and battery storage.',
     details: 'Buyers can search the catalogue, download Adani Solar product sheets and find the nearest warehouse before contacting the sales team.',
   },
@@ -23,7 +29,11 @@ export const projects = [
     type: 'Websites',
     category: 'Travel · Vehicle rentals',
     preview: 'rs-tours.webp',
-    url: 'https://rs-tours-travels-9dd4.vercel.app/',
+    photos: [
+      { file: 'drive.webp', alt: 'Mountain drive at sunrise' },
+      { file: 'india.webp', alt: 'Travel destination illustration' },
+      { file: 'mountains.webp', alt: 'A road trip through the hills' },
+    ],
     summary: 'A trip planner that pairs tour ideas with a fleet of eight vehicles and WhatsApp enquiries.',
     details: 'Travellers can start with a destination or browse the fleet by vehicle. Once they find a suitable option, they can share their plans directly with the team on WhatsApp.',
   },
@@ -32,7 +42,10 @@ export const projects = [
     type: 'Websites',
     category: 'Interiors · 3D design studio',
     preview: 'well-wood.webp',
-    url: 'https://well-wood-interiors.vercel.app/',
+    photos: [
+      { file: 'kitchen.webp', alt: 'Kitchen interior concept' },
+      { file: 'living.webp', alt: 'Living room concept' },
+    ],
     summary: 'An interactive studio where homeowners can explore room designs before a consultation.',
     details: 'Homeowners can explore concept interiors in 3D, browse services from modular kitchens to construction and get in touch on WhatsApp to discuss their space.',
   },
@@ -41,18 +54,12 @@ export const projects = [
     type: 'Websites',
     category: 'Equipment · 3D catalogue',
     preview: 'sumukha.webp',
-    url: 'https://sumukha-technology.vercel.app/',
+    photos: [
+      { file: 'sorter.webp', alt: 'Currency sorting machine' },
+      { file: 'counter.webp', alt: 'Currency counting machine' },
+    ],
     summary: 'A product viewer for comparing cash counting, sorting and counterfeit detection machines.',
     details: 'Buyers can rotate a model, zoom in on its controls, then switch to a product photo. Filters narrow the range before the buyer requests a quote from a local team.',
-  },
-  {
-    name: 'NYUP',
-    type: 'Websites',
-    category: 'Fashion · Online store',
-    preview: 'nyup.webp',
-    url: 'https://nyup-website.vercel.app/',
-    summary: 'A streetwear storefront with a rotating T-shirt collection and a slide-out shopping cart.',
-    details: 'Selecting a design in the rotating display takes shoppers to the matching item in the catalogue. They can adjust quantities and see the cart total without leaving the collection.',
   },
   {
     name: 'WeKraft Sales Dashboard',
