@@ -1,5 +1,4 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import mark from '../favicon.svg';
 import '@fontsource-variable/dm-sans';
 import '@fontsource/instrument-serif/latin-400-italic.css';
 import './styles.css';
@@ -36,7 +35,7 @@ function Arrow({ direction = 'up-right' }) {
 function Brand() {
   return (
     <a href="#top" className="brand" aria-label="Vistaar Innovations home">
-      <img src={mark} width="48" height="40" alt="" />
+      <img src="/brand/vistaar-v.png" width="52" height="52" alt="" />
       <span>Vistaar<small>Innovations</small></span>
     </a>
   );
@@ -153,6 +152,9 @@ function Studio() {
       <section id="approach" className="sec about">
         <div className="wrap split">
           <div><p className="eyebrow">About the studio</p><h2>Why Vistaar?</h2></div>
+          <img className="studio-badge" src="/brand/vistaar-badge.webp" width="800" height="800"
+            loading="lazy" decoding="async"
+            alt="Vistaar Innovations. Ideas, solutions, a brighter tomorrow. Innovation without limits." />
           <div>
             <p>Vistaar means <em>expansion</em> in Sanskrit. We bring design, development and marketing together to help businesses reach more people.</p>
             <p>For a solar distributor, that can mean two different tools. Buyers need a simple way to compare panels. The sales team needs a dashboard to see which products move in each warehouse. You can explore both in our portfolio.</p>

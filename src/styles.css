@@ -63,7 +63,7 @@ button { background: none; border: 0; padding: 0; cursor: pointer; }
 .head-in { height: var(--bar); justify-content: space-between; }
 .brand { display: inline-flex; align-items: center; gap: 8px; text-transform: uppercase; color: white; }
 .brand:hover { text-decoration: none; }
-.brand img { display: block; filter: brightness(1.4); }
+.brand img { display: block; height: auto; }
 .brand span { font-weight: 820; font-size: 1.35rem; line-height: 1.1; letter-spacing: .025em; }
 .brand small { display: block; margin-top: 4px; font-weight: 500; font-size: .61rem; letter-spacing: .28em; }
 .nav { gap: clamp(22px, 3vw, 54px); }
@@ -184,6 +184,15 @@ details[open] summary span::after { transform: rotate(0); }
 .stages span { color: var(--accent); font-size: .92rem; font-weight: 600; }
 .stages h3 { margin: 28px 0 14px; }
 .about { background: #e8f1ff; }
+.about .split { row-gap: 26px; }
+.studio-badge {
+  align-self: center; justify-self: center;
+  display: block; width: min(100%, 390px); height: auto;
+  clip-path: circle(48% at 49.7% 49.6%);
+}
+@media (min-width: 821px) {
+  .studio-badge { grid-area: 1 / 1 / 3 / 2; }
+}
 .about p:not(.eyebrow) { max-width: 57ch; font-size: 1.08rem; margin-bottom: 18px; color: #394b65; }
 .about .split > div:last-child p:first-child { font-size: clamp(1.55rem, 2.1vw, 2.14rem); color: var(--text); line-height: 1.32; letter-spacing: -.03em; }
 .about em { font-size: 1.2em; }
@@ -223,7 +232,8 @@ footer { border-top: 1px solid #253349; }
   .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(4px) rotate(45deg); }
   .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-4px) rotate(-45deg); }
   .head-cta { margin-left: auto; margin-right: 16px; font-size: .84rem; min-height: 40px; padding: 9px 15px; gap: 7px; }
-  .brand img { width: 38px; }
+  .brand img { width: 42px; }
+  .studio-badge { width: min(89%, 314px); }
   .brand span { font-size: 1.08rem; }
   .brand small { font-size: .51rem; }
   .hero-in { padding-block: calc(var(--bar) + 42px) 0; min-height: 0; }
@@ -253,7 +263,7 @@ footer { border-top: 1px solid #253349; }
   .stages h3 { margin: 16px 0 10px; }
 }
 @media (max-width: 369px) {
-  .brand img { width: 29px; }
+  .brand img { width: 34px; }
   .hero-cta .btn:not(.head-cta) { gap: 5px; padding-inline: 12px; }
   .hero-cta a, .hero-cta .btn:not(.head-cta) { font-size: .83rem; }
   .head-cta { padding-inline: 12px; margin-right: 5px; }
