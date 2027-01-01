@@ -55,7 +55,7 @@ DNS can take up to a few hours to propagate.
 
 ```
 index.html     the entire site — markup, styles and one small script
-favicon.svg    the V mark, used as the browser tab icon
+public/brand/  Vistaar logo, browser icon and studio badge
 ```
 
 Everything lives in `index.html` on purpose: at this size a build pipeline costs more
